@@ -21,6 +21,16 @@
             </intent-filter>
         </activity>
         
+        <activity
+            android:name=".AddStudentActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+        
+        <activity
+            android:name=".StudentDetailActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+        
     </application>
 
 </manifest>

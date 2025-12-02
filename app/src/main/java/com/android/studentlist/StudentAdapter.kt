@@ -18,12 +18,8 @@ class StudentAdapter(
             binding.tvStudentName.text = student.name
             binding.tvStudentId.text = student.id
 
-            binding.studentItemLayout.setOnClickListener {
+            binding.root.setOnClickListener {
                 onItemClick(student)
-            }
-
-            binding.btnDelete.setOnClickListener {
-                onDeleteClick(position)
             }
         }
     }
